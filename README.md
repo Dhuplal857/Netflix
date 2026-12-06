@@ -1,3 +1,3 @@
 # Netflix
-
+![netflix dhup](https://github.com/Dhuplal857/Netflix/blob/main/netflix.jpeg)
 Netflix is a leading global subscription streaming service that delivers a vast library of award-winning TV shows, movies, anime, documentaries, live events, and mobile games directly to internet-connected devices. Founded in 1997 as a DVD-by-mail rental business, it pioneered on-demand digital streaming and revolutionized modern entertainment by producing acclaimed original programming alongside popular licensed films and international titles. For a flat monthly fee with no long-term contracts or commercials on standard plans, members can watch unlimited content anytime, anywhere—including downloading titles for offline viewing on smartphones, tablets, smart TVs, and computers.
